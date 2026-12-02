@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GD Ascend | Find Your Next Hardest</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+
+    body {
+      background: #0c0b12;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+    }
+
+    nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 8%;
+      border-bottom: 1px solid #25212f;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .logo span { color: #9865ff; }
+
+    nav a {
+      color: #aaa4b9;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+
+    main {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .tag {
+      color: #ad8bff;
+      letter-spacing: 4px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -3px;
+    }
+
+    h1 span { color: #9865ff; }
+
+    .description {
+      color: #a8a2b5;
+      font-size: 17px;
+      line-height: 1.7;
+      max-width: 470px;
+      margin: 25px 0 35px;
+    }
+
+    .cta {
+      background: #8654e8;
+      color: white;
+      border: 0;
+      padding: 17px 35px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .cta:hover {
+      background: #a078ff;
+      transform: translateY(-2px);
+    }
+
+    .features {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 65px;
+    }
+
+    .feature {
+      background: #17141f;
+      border: 1px solid #30283e;
+      border-radius: 10px;
+      padding: 20px;
+      width: 190px;
+    }
+
+    .feature h3 {
+      color: #b99aff;
+      margin-bottom: 8px;
+    }
+
+    .feature p {
+      color: #9992a8;
+      font-size: 13px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #686273;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">GD <span>ASCEND</span></div>
+    <div>
+      <a href="/">Home</a>
+      <a href="#features">Features</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="tag">YOUR PROGRESSION STARTS HERE</div>
+
+    <h1>FIND YOUR<br><span>NEXT HARDEST.</span></h1>
+
+    <p class="description">
+      A smarter way to find your next Geometry Dash
+      challenge. Discover levels suited to your
+      progression, skillset and experience.
+    </p>
+
+    <button class="cta" onclick="alert('Calculator coming soon!')">
+      EXPLORE ASCEND →
+    </button>
+
+    <div class="features" id="features">
+      <div class="feature">
+        <h3>Progression</h3>
+        <p>Find suitable next hardest levels.</p>
+      </div>
+      <div class="feature">
+        <h3>Personalized</h3>
+        <p>Recommendations based on your experience.</p>
+      </div>
+      <div class="feature">
+        <h3>Community</h3>
+        <p>Built around real player progression.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>GD ASCEND · FIND YOUR NEXT HARDEST.</footer>
+
+</body>
+</html>
